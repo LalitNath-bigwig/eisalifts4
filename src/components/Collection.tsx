@@ -74,7 +74,7 @@ function Pinned() {
       ))}
 
       <div className="sticky top-0 flex h-screen items-center overflow-hidden">
-        <div className="mx-auto grid w-full max-w-8xl grid-cols-[1fr_1.3fr] items-center gap-16 px-6 pt-12">
+        <div className="mx-auto grid w-full max-w-8xl grid-cols-[1fr_1.3fr] items-center gap-16 px-6 pt-16">
           <div>
             <h2 className="serif text-[clamp(2.6rem,4.4vw,4rem)] text-ink">Eight kinds of lift</h2>
 

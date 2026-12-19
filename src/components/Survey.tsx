@@ -41,7 +41,7 @@ function PhoneView() {
   return (
     <div ref={ref} className="relative mx-auto w-full max-w-[420px] sm:max-w-[540px] lg:mr-0">
       {/* Phone */}
-      <div className="relative mx-auto aspect-[9/17] w-[78%] rounded-[40px] bg-ink p-[9px] shadow-[0_40px_80px_-40px_rgb(14_26_43/0.55)] sm:mx-0 sm:w-[300px] lg:h-[min(600px,calc(100svh-170px))] lg:w-auto">
+      <div className="relative mx-auto aspect-[9/17] w-[78%] rounded-[40px] bg-ink p-[9px] shadow-[0_40px_80px_-40px_rgb(14_26_43/0.55)] sm:mx-0 sm:w-[300px] lg:h-[min(600px,calc(100svh-190px))] lg:w-auto">
         <div className="relative h-full w-full overflow-hidden rounded-[31px] bg-night">
           <Image
             src="/img/open-car.jpg"
@@ -155,7 +155,7 @@ export default function Survey() {
 
   return (
     <section id="survey" className="flex items-center overflow-hidden bg-paper py-20 sm:py-28 lg:min-h-[100svh] lg:py-14">
-      <div className="mx-auto grid w-full max-w-8xl items-center gap-14 px-6 lg:grid-cols-[1.05fr_1fr] lg:gap-16 lg:pt-12">
+      <div className="mx-auto grid w-full max-w-8xl items-center gap-14 px-6 lg:grid-cols-[1.05fr_1fr] lg:gap-16 lg:pt-16">
         <div>
           <Reveal>
             <h2 className="serif max-w-[22ch] text-[clamp(2.3rem,3.6vw,3.4rem)] text-ink">Measure your site with your phone camera</h2>

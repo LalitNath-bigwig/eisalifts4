@@ -100,7 +100,7 @@ export default function Nav() {
   const dark = !light;
   const panel = dark
     ? "bg-[rgb(18_22_28/0.92)] text-white ring-1 ring-white/10"
-    : "bg-[rgb(255_255_255/0.96)] text-ink ring-1 ring-ink/8 shadow-[0_18px_50px_-20px_rgb(14_26_43/0.35)]";
+    : "bg-white text-ink ring-1 ring-ink/8 shadow-[0_18px_50px_-20px_rgb(14_26_43/0.35)]";
   const linkTone = dark ? "text-white/80 hover:text-white" : "text-ink/80 hover:text-ink";
 
   return (
@@ -109,7 +109,7 @@ export default function Nav() {
         dark ? "glass bg-[rgb(13_15_18/0.72)] text-white" : "glass-light bg-[rgb(255_255_255/0.78)] text-ink shadow-[0_1px_0_rgb(0_0_0/0.06)]"
       } backdrop-blur-xl backdrop-saturate-150`}
     >
-      <div className="mx-auto flex h-12 max-w-8xl items-center justify-between px-6">
+      <div className="mx-auto flex h-16 max-w-8xl items-center justify-between px-6">
         <a href="#top" aria-label="EISA Lifts, back to top" className="press">
           <Image
             src={dark ? "/logo-white.png" : "/logo-red.png"}
@@ -117,12 +117,12 @@ export default function Nav() {
             width={900}
             height={182}
             priority
-            className="h-[18px] w-auto"
+            className="h-[22px] w-auto"
             style={{ width: "auto" }}
           />
         </a>
 
-        <nav ref={navRef} aria-label="Main" className="hidden h-full items-center gap-8 md:flex">
+        <nav ref={navRef} aria-label="Main" className="hidden h-full items-center gap-10 md:flex">
           {menus.map((m) =>
             m.items ? (
               <div key={m.label} className="relative flex h-full items-center" onPointerEnter={() => show(m.label)} onPointerLeave={hide}>
@@ -131,7 +131,7 @@ export default function Nav() {
                   aria-expanded={menu === m.label}
                   aria-controls={`menu-${m.label}`}
                   onClick={() => (menu === m.label ? setMenu(null) : show(m.label))}
-                  className={`flex items-center gap-1.5 text-[13px] transition-colors ${menu === m.label ? (dark ? "text-white" : "text-ink") : linkTone}`}
+                  className={`flex items-center gap-1.5 text-[15px] transition-colors ${menu === m.label ? (dark ? "text-white" : "text-ink") : linkTone}`}
                 >
                   {m.label}
                   <Chevron open={menu === m.label} />
@@ -157,7 +157,7 @@ export default function Nav() {
                                 onClick={() => setMenu(null)}
                                 className={`block rounded-xl px-3.5 py-2.5 transition-colors ${dark ? "hover:bg-white/8" : "hover:bg-paper"}`}
                               >
-                                <span className="block text-[14px]">{it.label}</span>
+                                <span className="block text-[15px]">{it.label}</span>
                                 {it.note && <span className={`mt-0.5 block text-[12px] ${dark ? "text-white/55" : "text-mute"}`}>{it.note}</span>}
                               </a>
                             </li>
@@ -167,7 +167,7 @@ export default function Nav() {
                           <a
                             href={m.href}
                             onClick={() => setMenu(null)}
-                            className={`mt-1 block rounded-xl border-t px-3.5 pb-1.5 pt-3 text-[13px] ${dark ? "border-white/10 text-white/70 hover:text-white" : "border-line text-mute hover:text-ink"}`}
+                            className={`mt-1 block rounded-xl border-t px-3.5 pb-1.5 pt-3 text-[14px] ${dark ? "border-white/10 text-white/70 hover:text-white" : "border-line text-mute hover:text-ink"}`}
                           >
                             See the whole range
                           </a>
@@ -178,7 +178,7 @@ export default function Nav() {
                 </AnimatePresence>
               </div>
             ) : (
-              <a key={m.label} href={m.href} className={`text-[13px] transition-colors ${linkTone}`}>
+              <a key={m.label} href={m.href} className={`text-[15px] transition-colors ${linkTone}`}>
                 {m.label}
               </a>
             ),
@@ -186,12 +186,12 @@ export default function Nav() {
         </nav>
 
         <div className="flex items-center gap-2">
-          <a href="#contact" className="press rounded-full bg-signal px-4 py-1.5 text-[13px] font-medium text-white hover:bg-signal-dark">
+          <a href="#contact" className="press rounded-full bg-signal px-5 py-2.5 text-[15px] font-medium text-white hover:bg-signal-dark">
             Get a quote
           </a>
           <button
             type="button"
-            className="press grid h-9 w-9 place-items-center md:hidden"
+            className="press grid h-11 w-11 place-items-center md:hidden"
             aria-expanded={open}
             aria-controls="mobile-menu"
             aria-label={open ? "Close menu" : "Open menu"}
@@ -214,7 +214,7 @@ export default function Nav() {
             animate={{ height: "auto", opacity: 1 }}
             exit={{ height: 0, opacity: 0 }}
             transition={spring}
-            className="max-h-[calc(100dvh-3rem)] overflow-y-auto md:hidden"
+            className="max-h-[calc(100dvh-4rem)] overflow-y-auto md:hidden"
           >
             <ul className="px-5 pb-6 pt-2">
               {menus.map((m) => (
