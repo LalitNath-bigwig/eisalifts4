@@ -3,7 +3,7 @@
 import { AnimatePresence, motion } from "motion/react";
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
-import { products } from "@/content";
+import { products, services } from "@/content";
 
 type Item = { href: string; label: string; note?: string };
 type Menu = { label: string; href: string; items?: Item[]; wide?: boolean };
@@ -16,16 +16,15 @@ const menus: Menu[] = [
     items: products.map((p) => ({ href: `#lift-${p.slug}`, label: p.name })),
   },
   {
-    label: "Company",
-    href: "#about",
+    label: "Services",
+    href: "#contact",
     items: [
-      { href: "#about", label: "About EISA", note: "Who we are and what we make" },
-      { href: "#technology", label: "Technology", note: "Single-wire, VVVF and standby" },
-      { href: "#quality", label: "Quality", note: "Materials and named suppliers" },
-      { href: "#clients", label: "Clients", note: "Teams we work with" },
-      { href: "#survey", label: "Camera survey", note: "Measure your site live with your phone" },
+      ...services.map((sv) => ({ href: "#contact", label: sv.title })),
+      { href: "#survey", label: "Live camera survey" },
     ],
   },
+  { label: "About", href: "#about" },
+  { label: "Technology", href: "#technology" },
   { label: "Contact", href: "#contact" },
 ];
 
@@ -110,7 +109,7 @@ export default function Nav() {
         dark ? "glass bg-[rgb(13_15_18/0.72)] text-white" : "glass-light bg-[rgb(255_255_255/0.78)] text-ink shadow-[0_1px_0_rgb(0_0_0/0.06)]"
       } backdrop-blur-xl backdrop-saturate-150`}
     >
-      <div className="mx-auto flex h-12 max-w-[1080px] items-center justify-between px-5">
+      <div className="mx-auto flex h-12 max-w-8xl items-center justify-between px-6">
         <a href="#top" aria-label="EISA Lifts, back to top" className="press">
           <Image
             src={dark ? "/logo-white.png" : "/logo-red.png"}
@@ -147,12 +146,12 @@ export default function Nav() {
                       exit={{ opacity: 0, y: -4, scale: 0.98, transition: { duration: 0.15 } }}
                       transition={spring}
                       style={{ transformOrigin: "50% 0%" }}
-                      className={`absolute left-1/2 top-full -translate-x-1/2 pt-2 ${m.wide ? "w-[520px]" : "w-[300px]"}`}
+                      className={`absolute left-1/2 top-full -translate-x-1/2 pt-2 ${m.wide ? "w-[520px]" : "w-[260px]"}`}
                     >
                       <div className={`rounded-2xl p-2 backdrop-blur-xl ${panel}`}>
                         <ul className={m.wide ? "grid grid-cols-2 gap-0.5" : "grid gap-0.5"}>
                           {m.items.map((it) => (
-                            <li key={it.href}>
+                            <li key={it.label}>
                               <a
                                 href={it.href}
                                 onClick={() => setMenu(null)}
@@ -241,7 +240,7 @@ export default function Nav() {
                             className="overflow-hidden"
                           >
                             {m.items.map((it) => (
-                              <li key={it.href}>
+                              <li key={it.label}>
                                 <a
                                   href={it.href}
                                   onClick={() => setOpen(false)}

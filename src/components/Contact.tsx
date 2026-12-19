@@ -35,7 +35,7 @@ export default function Contact() {
 
   return (
     <section id="contact" className="bg-white py-24 sm:py-36">
-      <div className="mx-auto grid max-w-[1200px] gap-14 px-6 lg:grid-cols-[1fr_1.2fr] lg:gap-20">
+      <div className="mx-auto grid max-w-8xl gap-14 px-6 lg:grid-cols-[1fr_1.2fr] lg:gap-20">
         <Reveal>
           <h2 className="serif text-[clamp(2.4rem,5vw,4.25rem)] text-ink">Let’s talk about your building</h2>
           <p className="mt-5 max-w-[42ch] text-[17px] leading-[1.7] text-ink-2">

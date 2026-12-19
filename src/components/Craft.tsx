@@ -11,7 +11,7 @@ const materials = [
 export default function Craft() {
   return (
     <section id="quality" className="bg-paper py-24 sm:py-36">
-      <div className="mx-auto grid max-w-[1200px] items-center gap-14 px-6 lg:grid-cols-2 lg:gap-24">
+      <div className="mx-auto grid max-w-8xl items-center gap-14 px-6 lg:grid-cols-2 lg:gap-24">
         <RevealImage
           src="/img/welding.jpg"
           alt="A welder at work, sparks flying from a steel frame"

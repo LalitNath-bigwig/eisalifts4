@@ -9,7 +9,7 @@ const facts = [
 export default function Intro() {
   return (
     <section id="about" className="bg-white py-24 sm:py-36">
-      <div className="mx-auto max-w-[1080px] px-6">
+      <div className="mx-auto max-w-8xl px-6">
         <div className="grid gap-10 lg:grid-cols-[1.25fr_1fr] lg:gap-20">
           <Reveal>
             <h2 className="serif text-[clamp(2.2rem,4.6vw,4rem)] text-ink">

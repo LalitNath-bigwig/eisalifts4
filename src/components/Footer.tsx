@@ -4,7 +4,7 @@ import { contact, products, services } from "@/content";
 export default function Footer() {
   return (
     <footer className="bg-white text-[13px] leading-relaxed text-mute">
-      <div className="mx-auto max-w-[1200px] border-t border-line px-6 py-14">
+      <div className="mx-auto max-w-8xl border-t border-line px-6 py-14">
         <Image src="/logo-red.png" alt="EISA" width={900} height={182} className="h-5 w-auto" style={{ width: "auto" }} />
         <div className="mt-8 grid gap-8 sm:grid-cols-3">
           <nav aria-label="Lifts">

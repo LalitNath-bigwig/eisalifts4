@@ -5,7 +5,7 @@ import Reveal from "./Reveal";
 export default function Clients() {
   return (
     <section id="clients" className="border-t border-line bg-white py-20 sm:py-24">
-      <div className="mx-auto max-w-[1080px] px-6">
+      <div className="mx-auto max-w-8xl px-6">
         <Reveal>
           <h2 className="text-center text-[15px] text-mute">Trusted by teams across India</h2>
         </Reveal>

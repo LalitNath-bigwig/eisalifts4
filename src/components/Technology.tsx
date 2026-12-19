@@ -23,7 +23,7 @@ const items = [
 export default function Technology() {
   return (
     <section id="technology" className="bg-white py-24 sm:py-36">
-      <div className="mx-auto max-w-[1200px] px-6">
+      <div className="mx-auto max-w-8xl px-6">
         <Reveal className="mx-auto max-w-[760px] text-center">
           <h2 className="serif text-[clamp(2.4rem,5vw,4.25rem)] text-ink">Quiet engineering inside every car</h2>
           <p className="mx-auto mt-5 max-w-[52ch] text-[17px] leading-relaxed text-mute">
@@ -35,12 +35,12 @@ export default function Technology() {
           <DriftImage
             src="/img/gold-hall.jpg"
             alt="A row of lift doors in a warmly lit marble hall"
-            sizes="(min-width: 1200px) 1152px, 100vw"
+            sizes="(min-width: 1408px) 1360px, 100vw"
             className="aspect-[4/3] rounded-[24px] sm:aspect-[21/9]"
           />
         </Reveal>
 
-        <ul className="mx-auto mt-16 grid max-w-[1080px] gap-x-16 gap-y-12 md:grid-cols-2">
+        <ul className="mt-16 grid gap-x-16 gap-y-12 md:grid-cols-2">
           {items.map((t, i) => (
             <li key={t.title}>
               <Reveal delay={(i % 2) * 0.08} className="border-t border-ink/15 pt-6">

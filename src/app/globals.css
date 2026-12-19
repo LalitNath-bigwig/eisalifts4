@@ -1,6 +1,7 @@
 @import "tailwindcss";
 
 @theme {
+  --container-8xl: 88rem;
   --color-ink: #0e1a2b;
   --color-ink-2: #2c3a4e;
   --color-mute: #5b6878;
