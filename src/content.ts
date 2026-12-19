@@ -1,6 +1,6 @@
 export const contact = {
   company: "EISA Lifts Pvt. Ltd.",
-  address: ["A-10A, Phase-II", "Noida, Uttar Pradesh 201305", "India"],
+  address: ["Plot 00, Industrial Area", "City, State 000000", "India"],
   phones: [
     { label: "+91 120 454 2470", href: "tel:+911204542470" },
     { label: "+91 120 454 2480", href: "tel:+911204542480" },
@@ -175,7 +175,7 @@ export const faqs = [
   },
   {
     q: "Where are you based?",
-    a: "Our corporate office is at A-10A, Phase-II, Noida, Uttar Pradesh. Call +91 120 454 2470 or email sales@eisalifts.com to reach your nearest representative.",
+    a: "Our corporate office is at Plot 00, Industrial Area, City, State. Call +91 120 454 2470 or email sales@eisalifts.com to reach your nearest representative.",
   },
 ];
 
